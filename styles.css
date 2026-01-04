@@ -40,7 +40,7 @@ body{
 .cta:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(2,6,23,0.3)}
 
 .hero-image{width:140px;height:140px;border-radius:999px;background:linear-gradient(135deg,var(--accent1),var(--accent2));box-shadow:0 10px 30px rgba(2,6,23,0.6);display:flex;align-items:center;justify-content:center;color:#071022;font-weight:800;font-size:2rem;position:relative;overflow:hidden}
-.hero-image::after{content:"SB";display:block}
+.hero-image::after{content:"YK";display:block}
 .hero-image{animation:float 6s ease-in-out infinite}
 
 .card{background:linear-gradient(180deg, var(--glass), rgba(255,255,255,0.01));padding:1.5rem;border-radius:var(--radius);box-shadow:0 8px 28px rgba(2,6,23,0.6);margin-bottom:1.5rem;border:1px solid rgba(255,255,255,0.02)}
